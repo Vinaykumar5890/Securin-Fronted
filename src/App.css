@@ -1,0 +1,43 @@
+
+body {
+  background-color: #212529; /* Ensure body has a dark background */
+}
+
+/* Custom horizontal rule style */
+.hr-custom {
+  border: 0;
+  height: 2px;
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0));
+  margin: 1.5rem 0;
+}
+
+/* Glow effect for the main title */
+.text-glow {
+  text-shadow: 0 0 10px #ffc107, 0 0 20px #ffc107;
+}
+
+/* Custom styles for form controls in dark mode */
+.form-control-custom {
+  color: #fff !important;
+  background-color: #343a40 !important;
+  border: 1px solid #495057 !important;
+  transition: all 0.3s ease;
+}
+
+.form-control-custom:focus {
+  background-color: #495057 !important;
+  box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25);
+}
+
+/* Larger spinner for loading state */
+.spinner-lg {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Custom hover effect for table rows */
+.table-hover-custom tbody tr:hover {
+  background-color: #495057 !important;
+  transform: scale(1.01);
+  transition: all 0.2s ease-in-out;
+}
